@@ -68,4 +68,4 @@ Mac OS Xの写真アプリケーションで管理されている写真をTV画�
 
 ![アルバムブラウズ画面](wiki/img/album.png)
 
-![アルバムブラウズ画面](wiki/img/album-select)
+![アルバムブラウズ画面](wiki/img/album-select.png)
