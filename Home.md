@@ -26,11 +26,15 @@ Mac OS Xの写真アプリケーションで管理されている写真をTV画�
 
 写真の撮影日にしたがって年月日別にブラウズします。
 
-![撮影地ブラウズ画面](wiki/img/2017.png)
-![撮影地ブラウズ画面](wiki/img/2017-11.png)
-![撮影地ブラウズ画面](wiki/img/2017-11-12.png)
-![撮影地ブラウズ画面](wiki/img/2017-11-12-1300.png)
-![撮影地ブラウズ画面](wiki/img/2017-11-12-1300-photo.png)
+![撮影地ブラウズ画面](wiki/img/main-2017.png)
+
+![撮影地ブラウズ画面](wiki/img/main-2017-11.png)
+
+![撮影地ブラウズ画面](wiki/img/main-2017-11-12.png)
+
+![撮影地ブラウズ画面](wiki/img/main-2017-11-12-1300.png)
+
+![撮影地ブラウズ画面](wiki/img/main-2017-11-12-1300-photo.png)
 
 #### ピープル
 
@@ -40,18 +44,20 @@ Mac OS Xの写真アプリケーションで管理されている写真をTV画�
 
 写真に設定されている位置情報にしたがって撮影地ごとの年月日別にブラウズします。
 
-![撮影地ブラウズ画面](wiki/img/italy.png)
-![撮影地ブラウズ画面](wiki/img/italy.png)
-![撮影地ブラウズ画面](wiki/img/italy.png)
+![撮影地ブラウズ画面](wiki/img/main-italy.png)
+
+![撮影地ブラウズ画面](wiki/img/main-italy-2016-08-06-0148.png)
+
+![撮影地ブラウズ画面](wiki/img/main-italy-2016-08-06-0148-photo.png)
 
 #### ビデオ
 
 ビデオをブラウズします。
 
-![ビデオブラウズ画面](wiki/img/video.png)
+![ビデオブラウズ画面](wiki/img/main-video.png)
 
 #### アルバム
 
 写真アプリケーションのアルバムの階層構造にしたがってブラウズします。
 
-![アルバムブラウズ画面](wiki/img/album.png)
+![アルバムブラウズ画面](wiki/img/main-album.png)
